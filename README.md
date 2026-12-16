@@ -1,9 +1,33 @@
-👋 Hi, I’m Fernando Galvão.
+# Fernando Galvão
 
-I am a "lifelong learner," curious by nature, always eager to learn about new, innovative, and disruptive technologies. I have a specific interest in Data Science and Artificial Intelligence techniques.
-My hobbies include: reading books - from technical ones to, especially, non-technical ones, since they develop imaginative capacity and, consequently, creativity and problem-solving skills; I also enjoy listening to music; going out with my family and watching movies, series, and documentaries.
+## Sobre
 
-<!---
-FGalvao77/FGalvao77 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Sou Fernando Galvão, profissional com mais de 25 anos de experiência na indústria automotiva, atuando em qualidade e produção, em transição para a área de dados. Busco vagas júnior de Ciência de Dados / Análise de Dados, em modelo remoto ou híbrido em São Paulo, com base em Caçapava/SP.
+
+## Ferramentas
+
+- Python, SQL, Excel avançado e Power BI
+- Estatística e machine learning
+- Linux (cursos do IFSP, do básico ao avançado, concluídos)
+
+## Formação
+
+- TI com ênfase em Análise de Dados — Univesp
+- Ciência de Dados — UNICID
+- Pós-graduação em IA e Aprendizado de Máquina — Cruzeiro do Sul
+- Pós-graduação em Engenharia de Dados e IA — Anhanguera
+
+## Projetos em destaque
+
+- [Classificação de e-mails com NLP](https://github.com/FGalvao77/natural-language-processing-techniques-for-email-classification) — técnicas de PLN para classificar e-mails (TF-IDF, Naive Bayes/SVM) com API em FastAPI.
+- [Pipeline MLOps — câncer de mama](https://github.com/FGalvao77/mlops-breast-cancer-pipeline) — pipeline de machine learning com foco em MLOps.
+- [Previsão de preços de imóveis com MLOps](https://github.com/FGalvao77/predicting-property-prices-using-mlops-techniques) — projeto de ML aplicado a preços de imóveis com técnicas de MLOps.
+- [Projeto end-to-end com MLflow](https://github.com/FGalvao77/end-to-end-mlflow-project) — pipeline completo de ML com rastreamento de experimentos no MLflow.
+- [EDA com SQLite e Python](https://github.com/FGalvao77/-INTRO-EDA-Exploratory-Data-Analysis-with-SQLite-Python) — análise exploratória de dados com SQLite e Python.
+- [Projeto de engenharia de dados](https://github.com/FGalvao77/my-data-engineering-project) — projeto em Jupyter de engenharia de dados.
+
+## Contato
+
+- LinkedIn: https://www.linkedin.com/in/fernandocsgalvao/
+- Localização: Caçapava, São Paulo, Brasil — remoto/híbrido em São Paulo
+- Idiomas: inglês intermediário, espanhol básico
